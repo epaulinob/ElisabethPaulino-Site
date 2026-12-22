@@ -57,7 +57,7 @@ export function Hero() {
         <ul className="mx-auto grid max-w-6xl gap-4 px-4 py-5 text-sm text-white sm:grid-cols-3 sm:px-6">
           <li className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" />
-            {t.trustVirtual}
+            {t.trustServices}
           </li>
           <li className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" />

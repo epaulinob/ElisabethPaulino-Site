@@ -61,7 +61,7 @@ export function Footer() {
               WhatsApp {siteConfig.whatsappDisplay}
             </a>
           </p>
-          <p className="mt-4">100% virtual · {t.aboutFacts[1].value}</p>
+          <p className="mt-4">{t.aboutFacts[1].value}</p>
           <p className="mt-6 text-white/70">{t.footerRights}</p>
         </div>
       </div>

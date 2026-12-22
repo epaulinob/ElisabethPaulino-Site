@@ -1,8 +1,8 @@
 # Elisabeth Paulino
 
-Sitio bilingüe de [elisabethpaulino.com](https://elisabethpaulino.com): bookkeeping, organización contable y preparación de impuestos virtual.
+Sitio bilingüe de [elisabethpaulino.com](https://elisabethpaulino.com): bookkeeping, organización contable, payroll y preparación de impuestos.
 
-Bilingual site for [elisabethpaulino.com](https://elisabethpaulino.com): virtual bookkeeping, financial organization, and tax preparation.
+Bilingual site for [elisabethpaulino.com](https://elisabethpaulino.com): bookkeeping, financial organization, payroll, and tax preparation.
 
 ## Desarrollo / Develop
 
