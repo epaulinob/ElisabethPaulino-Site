@@ -1,5 +1,6 @@
 import { About } from './components/About'
 import { Contact } from './components/Contact'
+import { Credentials } from './components/Credentials'
 import { Faq } from './components/Faq'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
@@ -24,6 +25,7 @@ export default function App() {
         <HowItWorks />
         <Payments />
         <About />
+        <Credentials />
         <Faq />
         <Contact />
       </main>

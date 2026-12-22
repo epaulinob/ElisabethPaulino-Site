@@ -9,7 +9,7 @@ export function Contact() {
   const { selected } = useServiceChoice()
 
   return (
-    <section id="contacto" className="bg-white">
+    <section id="contacto" className="bg-cream">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_0.9fr] lg:py-20">
         <div>
           <p className="font-display text-sm font-semibold tracking-[0.14em] text-navy uppercase">
@@ -28,7 +28,7 @@ export function Contact() {
           </div>
         </div>
 
-        <dl className="rounded-2xl border border-navy/10 bg-cream p-6 sm:p-8">
+        <dl className="rounded-2xl border border-navy/10 bg-white p-6 sm:p-8">
           <div className="border-b border-navy/10 py-4 first:pt-0">
             <dt className="text-sm font-semibold text-muted">{t.contactEmail}</dt>
             <dd className="mt-1">
@@ -64,14 +64,6 @@ export function Contact() {
               >
                 {siteConfig.whatsappDisplay}
               </a>
-            </dd>
-          </div>
-          <div className="border-b border-navy/10 py-4">
-            <dt className="text-sm font-semibold text-muted">
-              {t.contactModality}
-            </dt>
-            <dd className="mt-1 font-display text-lg font-semibold text-navy">
-              100% virtual
             </dd>
           </div>
           <div className="py-4 pb-0">

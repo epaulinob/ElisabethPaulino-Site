@@ -7,7 +7,7 @@ export function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="preguntas" className="bg-cream">
+    <section id="preguntas" className="bg-white">
       <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:py-20">
         <p className="font-display text-sm font-semibold tracking-[0.14em] text-navy uppercase">
           {t.faqEyebrow}

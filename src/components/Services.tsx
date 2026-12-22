@@ -17,7 +17,7 @@ export function Services() {
         </h2>
         <p className="mt-4 max-w-2xl text-muted">{t.servicesLead}</p>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
           {t.services.map((service, index) => (
             <button
               key={service.id}
