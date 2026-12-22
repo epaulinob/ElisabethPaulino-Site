@@ -15,9 +15,16 @@ export function Credentials() {
         </h2>
         <p className="mt-4 max-w-2xl text-muted">{t.credentialsLead}</p>
 
-        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {t.credentials.map((credential) => (
-            <li key={credential.id}>
+        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+          {t.credentials.map((credential, index) => (
+            <li
+              key={credential.id}
+              className={
+                index === 3
+                  ? 'lg:col-span-2 lg:col-start-2'
+                  : 'lg:col-span-2'
+              }
+            >
               <a
                 href={credential.href}
                 target="_blank"
