@@ -131,7 +131,7 @@ export const copy: Record<Lang, Copy> = {
     heroEyebrow: '100% virtual · Personas y pequeños negocios',
     subtitle:
       'Bookkeeping, Organización Contable y Preparación de Impuestos Virtual',
-    motto: 'Disfrutar de la vida mientras emprendes todo lo que se te ocurra.',
+    motto: 'Tú haz crecer tu negocio; yo me encargo de tus números.',
     heroLead:
       'Te ayudo a ordenar tus libros, entender tus números y preparar tus impuestos con un proceso claro, remoto y a tu ritmo.',
     ctaPrimary: 'Agenda tu cita gratuita (30 min)',
@@ -290,7 +290,7 @@ export const copy: Record<Lang, Copy> = {
     },
     heroEyebrow: '100% virtual · Individuals and small businesses',
     subtitle: 'Virtual Bookkeeping, Financial Organization & Tax Preparation',
-    motto: 'Enjoy life while building everything you imagine.',
+    motto: 'You grow your business—I handle your numbers.',
     heroLead:
       'I help you organize your books, understand your numbers, and prepare your taxes through a clear, remote process that moves at your pace.',
     ctaPrimary: 'Book a Free 30-Min Call',
