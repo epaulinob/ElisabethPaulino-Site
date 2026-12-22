@@ -19,7 +19,7 @@ function publicAsset(path: string) {
 export const siteConfig = {
   brandName: 'Elisabeth Paulino',
   siteUrl: 'https://elisabethpaulino.com',
-  bookingUrl: 'https://calendar.app.google/PVP911CLGbAiJJ5i7',
+  bookingUrl: 'https://calendar.app.google/5zDZ7CDGgScJSpAh6',
   whatsappUrl: 'https://wa.me/19073028116',
   email: 'office@elisabethpaulino.com',
   emailHref: 'mailto:office@elisabethpaulino.com',
