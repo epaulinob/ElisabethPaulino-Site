@@ -116,7 +116,7 @@ export const copy: Record<Lang, Copy> = {
     metaTitle:
       'Elisabeth Paulino | Bookkeeping, Organización Contable y Preparación de Impuestos Virtual',
     metaDescription:
-      'Bookkeeping, organización contable y preparación de impuestos 100% virtual para personas y pequeños negocios. Agenda una cita de exploración gratuita de 30 minutos en horario de Alaska.',
+      'Bookkeeping, organización contable y preparación de impuestos 100% virtual para personas y pequeños negocios. Agenda una cita de exploración gratuita de 30 minutos.',
     skip: 'Saltar al contenido',
     menuOpen: 'Abrir menú',
     menuClose: 'Cerrar menú',
@@ -136,7 +136,7 @@ export const copy: Record<Lang, Copy> = {
       'Te ayudo a ordenar tus libros, entender tus números y preparar tus impuestos con un proceso claro, remoto y a tu ritmo.',
     ctaPrimary: 'Agenda tu cita gratuita (30 min)',
     ctaSublabel:
-      'Cita de exploración y preguntas concretas · Horario de Alaska',
+      'Cita de exploración y preguntas concretas',
     ctaPolicy: 'Al agendar podrás revisar nuestras políticas de servicios.',
     ctaWhatsapp: 'Escríbeme por WhatsApp',
     selectorTitle: '¿Qué tipo de servicio buscas?',
@@ -153,7 +153,7 @@ export const copy: Record<Lang, Copy> = {
       taxes:
         'Preparación de impuestos personales y de pequeños negocios, con guía para la temporada 2027 y una lista clara para el proceso virtual.',
       exploration:
-        'Cita gratuita de 30 minutos en horario de Alaska (AKST/AKDT) para hacer preguntas concretas y definir el siguiente paso.',
+        'Cita gratuita de 30 minutos para hacer preguntas concretas y definir el siguiente paso.',
     },
     whatsappMessages: {
       bookkeeping: 'Hola Elisabeth, me interesa el servicio de Bookkeeping.',
@@ -162,7 +162,7 @@ export const copy: Record<Lang, Copy> = {
         'Hola Elisabeth, me interesa la Exploración de servicios.',
     },
     trustVirtual: 'Atención 100% virtual',
-    trustTimezone: 'Citas en horario de Alaska (AKST / AKDT)',
+    trustTimezone: 'Cita gratuita de 30 minutos',
     trustAudience: 'Personas y pequeños negocios',
     servicesEyebrow: 'Servicios',
     servicesTitle: 'Claridad contable, sin complicaciones',
@@ -192,10 +192,10 @@ export const copy: Record<Lang, Copy> = {
       {
         id: 'exploration',
         title: 'Exploración de servicios',
-        body: 'Cita gratuita de 30 minutos, en horario de Alaska (AKST/AKDT), para hacer preguntas concretas y definir el siguiente paso.',
+        body: 'Cita gratuita de 30 minutos para hacer preguntas concretas y definir el siguiente paso.',
         points: [
           'Cita de exploración gratuita de 30 minutos',
-          'Horario de Alaska (AKST / AKDT)',
+          'Cita 100% en línea',
           'Preguntas concretas y un siguiente paso claro',
         ],
       },
@@ -207,7 +207,7 @@ export const copy: Record<Lang, Copy> = {
     steps: [
       {
         title: 'Agenda tu cita',
-        body: 'Agenda tu cita de exploración gratuita (30 min, horario de Alaska).',
+        body: 'Agenda tu cita de exploración gratuita (30 min).',
       },
       {
         title: 'Revisamos tu situación',
@@ -220,7 +220,7 @@ export const copy: Record<Lang, Copy> = {
     ],
     midCtaTitle: '¿Lista o listo para ordenar tus números?',
     midCtaBody:
-      'La cita de exploración dura 30 minutos, no tiene costo y se agenda en horario de Alaska.',
+      'La cita de exploración dura 30 minutos, no tiene costo y se agenda en línea.',
     paymentsEyebrow: 'Pagos',
     paymentsTitle: 'Pagos a plazos con Affirm',
     paymentsBody:
@@ -235,7 +235,7 @@ export const copy: Record<Lang, Copy> = {
     ],
     aboutFacts: [
       { label: 'Modalidad', value: '100% virtual' },
-      { label: 'Horario de citas', value: 'Horario de Alaska (AKST / AKDT)' },
+      { label: 'Cita de exploración', value: '30 minutos, sin costo' },
       { label: 'Enfoque', value: 'Personas y pequeños negocios' },
     ],
     portraitAlt: 'Retrato de Elisabeth Paulino',
@@ -247,8 +247,8 @@ export const copy: Record<Lang, Copy> = {
         a: 'Sí. El servicio es 100% virtual. Trabajo de forma remota con personas y pequeños negocios, sin visitas a una oficina.',
       },
       {
-        q: '¿En qué horario se agendan las citas?',
-        a: 'Las citas se agendan en horario de Alaska (AKST / AKDT). Si estás en otra zona horaria, el enlace del calendario muestra la hora equivalente para que la confirmes antes de reservar.',
+        q: '¿Cómo se agendan las citas?',
+        a: 'Las citas se agendan en línea. El enlace del calendario muestra los horarios disponibles para que confirmes la hora antes de reservar.',
       },
       {
         q: '¿Cómo funcionan los pagos a plazos con Affirm?',
@@ -262,12 +262,12 @@ export const copy: Record<Lang, Copy> = {
     contactEyebrow: 'Contacto',
     contactTitle: 'Hablemos de tus libros e impuestos',
     contactLead:
-      'Agenda la cita de exploración gratuita o escríbeme. Respondo en horario de Alaska y el trabajo se realiza 100% virtual.',
+      'Agenda la cita de exploración gratuita o escríbeme. Respondo tus mensajes y el trabajo se realiza 100% virtual.',
     contactEmail: 'Correo',
     contactPhone: 'Teléfono',
     contactWhatsapp: 'WhatsApp',
     contactModality: 'Modalidad',
-    contactHours: 'Horario de citas',
+    contactHours: 'Cita de exploración',
     footerBlurb:
       'Bookkeeping, organización contable y preparación de impuestos virtual.',
     footerRights: '© 2026 Elisabeth Paulino',
@@ -276,7 +276,7 @@ export const copy: Record<Lang, Copy> = {
     metaTitle:
       'Elisabeth Paulino | Virtual Bookkeeping, Financial Organization & Tax Preparation',
     metaDescription:
-      '100% virtual bookkeeping, financial organization, and tax preparation for individuals and small businesses. Book a free 30-minute discovery call in Alaska Time.',
+      '100% virtual bookkeeping, financial organization, and tax preparation for individuals and small businesses. Book a free 30-minute discovery call.',
     skip: 'Skip to content',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
@@ -294,7 +294,7 @@ export const copy: Record<Lang, Copy> = {
     heroLead:
       'I help you organize your books, understand your numbers, and prepare your taxes through a clear, remote process that moves at your pace.',
     ctaPrimary: 'Book a Free 30-Min Call',
-    ctaSublabel: 'Discovery & Q&A call · Alaska Time',
+    ctaSublabel: 'Discovery & Q&A call',
     ctaPolicy: "You'll be able to review our service policies when booking.",
     ctaWhatsapp: 'Message on WhatsApp',
     selectorTitle: 'Which service are you looking for?',
@@ -311,7 +311,7 @@ export const copy: Record<Lang, Copy> = {
       taxes:
         'Personal and small-business tax preparation, with 2027 tax-season guidance and a clear virtual checklist.',
       exploration:
-        'A free 30-minute call in Alaska Time (AKST/AKDT) to ask concrete questions and map out the right next step.',
+        'A free 30-minute call to ask concrete questions and map out the right next step.',
     },
     whatsappMessages: {
       bookkeeping: "Hi Elisabeth, I'm interested in Bookkeeping.",
@@ -319,7 +319,7 @@ export const copy: Record<Lang, Copy> = {
       exploration: "Hi Elisabeth, I'm interested in Service Exploration.",
     },
     trustVirtual: '100% virtual service',
-    trustTimezone: 'Appointments in Alaska Time (AKST / AKDT)',
+    trustTimezone: 'Free 30-minute call',
     trustAudience: 'Individuals and small businesses',
     servicesEyebrow: 'Services',
     servicesTitle: 'Clear books, without the clutter',
@@ -349,10 +349,10 @@ export const copy: Record<Lang, Copy> = {
       {
         id: 'exploration',
         title: 'Service Exploration',
-        body: 'A free 30-minute discovery call in Alaska Time (AKST/AKDT) to ask concrete questions and map out the right next step.',
+        body: 'A free 30-minute discovery call to ask concrete questions and map out the right next step.',
         points: [
           'Free 30-minute discovery call',
-          'Alaska Time (AKST / AKDT)',
+          'Fully online appointment',
           'Concrete questions and a clear next step',
         ],
       },
@@ -364,7 +364,7 @@ export const copy: Record<Lang, Copy> = {
     steps: [
       {
         title: 'Book your call',
-        body: 'Book your free 30-minute discovery call (Alaska time).',
+        body: 'Book your free 30-minute discovery call.',
       },
       {
         title: 'We review your needs',
@@ -377,7 +377,7 @@ export const copy: Record<Lang, Copy> = {
     ],
     midCtaTitle: 'Ready to get your numbers in order?',
     midCtaBody:
-      'The discovery call lasts 30 minutes, has no cost, and is scheduled in Alaska Time.',
+      'The discovery call lasts 30 minutes, has no cost, and is scheduled online.',
     paymentsEyebrow: 'Payments',
     paymentsTitle: 'Installment payments with Affirm',
     paymentsBody:
@@ -392,7 +392,7 @@ export const copy: Record<Lang, Copy> = {
     ],
     aboutFacts: [
       { label: 'Modality', value: '100% virtual' },
-      { label: 'Appointment time', value: 'Alaska Time (AKST / AKDT)' },
+      { label: 'Discovery call', value: '30 minutes, no cost' },
       { label: 'Who I serve', value: 'Individuals and small businesses' },
     ],
     portraitAlt: 'Portrait of Elisabeth Paulino',
@@ -404,8 +404,8 @@ export const copy: Record<Lang, Copy> = {
         a: 'Yes. The service is 100% virtual. I work remotely with individuals and small businesses, with no office visit.',
       },
       {
-        q: 'What time zone are appointments in?',
-        a: 'Appointments are scheduled in Alaska Time (AKST / AKDT). If you are in another time zone, the calendar link shows the equivalent time so you can confirm it before booking.',
+        q: 'How are appointments scheduled?',
+        a: 'Appointments are booked online. The calendar link shows available times so you can confirm before booking.',
       },
       {
         q: 'How do Affirm installment payments work?',
@@ -419,12 +419,12 @@ export const copy: Record<Lang, Copy> = {
     contactEyebrow: 'Contact',
     contactTitle: 'Let’s talk about your books and taxes',
     contactLead:
-      'Book the free discovery call or send a message. I respond on Alaska Time, and the work is done 100% virtually.',
+      'Book the free discovery call or send a message. I reply to messages, and the work is done 100% virtually.',
     contactEmail: 'Email',
     contactPhone: 'Phone',
     contactWhatsapp: 'WhatsApp',
     contactModality: 'Modality',
-    contactHours: 'Appointment time',
+    contactHours: 'Discovery call',
     footerBlurb:
       'Virtual bookkeeping, financial organization, and tax preparation.',
     footerRights: '© 2026 Elisabeth Paulino',
